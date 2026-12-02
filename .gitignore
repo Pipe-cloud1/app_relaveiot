@@ -1,0 +1,30 @@
+# Android Studio
+*.iml
+.idea/
+.gradle/
+.kotlin/
+
+# Archivos de compilacion
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Configuracion local
+local.properties
+.DS_Store
+
+# Firebase
+google-services.json
+*firebase-adminsdk*.json
+serviceAccountKey.json
+
+# Credenciales y claves
+secrets.h
+.env
+.env.*
+*.jks
+*.keystore
+keystore.properties
